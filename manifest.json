@@ -2,7 +2,7 @@
     "format_version": 2,
     "header": {
         "name": "§6[§a★§6] Команды§a - v3.2.32",
-        "description": "§eЧучуть добавляет команд, напишіть «!help» щоб дізнатися більше.\n§bOpen Source under GNU GPLv3",
+        "description": "§e«!help» щоб дізнатися більше.\n§cАВТОР§f: Gems\n§aРепозиторій та ліцензія§f: https://github.com/gemsyt10/Custom_commands\n§b§lOpen Source",
         "uuid": "648a48b1-316b-4b8f-9e03-3efca93e5447",
         "version": [3, 2, 32],
         "min_engine_version": [1, 21, 130]
