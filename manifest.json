@@ -1,0 +1,36 @@
+{
+    "format_version": 2,
+    "header": {
+        "name": "§6[§a★§6] Команды§a - v3.2.32",
+        "description": "§eЧучуть добавляет команд, напишіть «!help» щоб дізнатися більше.\n§bOpen Source under GNU GPLv3",
+        "uuid": "648a48b1-316b-4b8f-9e03-3efca93e5447",
+        "version": [3, 2, 32],
+        "min_engine_version": [1, 21, 130]
+    },
+    "modules": [
+        {
+            "type": "data",
+            "uuid": "fb62e4e0-5b0d-47dc-b339-a023e7f2f2fd",
+            "version": [0, 0, 1]
+        },
+        {
+            "type": "script",
+            "language": "javascript",
+            "entry": "scripts/main.js",
+            "uuid": "88ce789b-831a-4d38-b075-0896fc59ff0a",
+            "version": [1, 6, 0]
+        }
+    ],
+    "dependencies": [
+        {
+            "description": "@minecraft/server module dependency",
+            "module_name": "@minecraft/server",
+            "version": "1.17.0-beta"
+        },
+        {
+            "description": "@minecraft/server-ui module dependency",
+            "module_name": "@minecraft/server-ui",
+            "version": "1.3.0"
+        }
+    ]
+}
